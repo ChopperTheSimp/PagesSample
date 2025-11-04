@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dota2 Hub — Fan Site</title>
+  <meta name="description" content="Dota2 Hub — heroes, patch notes, matches and community." />
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b0f12;--card:#0f1720;--accent:#e0462b;--muted:#94a3b8;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial;background:linear-gradient(180deg,#061018 0%, #07121a 60%);color:#e6eef6}
+    a{color:inherit;text-decoration:none}
+    header{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;border-bottom:1px solid rgba(255,255,255,0.03);backdrop-filter:blur(6px)}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,#ff6b3d,#b40f1a);display:flex;align-items:center;justify-content:center;font-weight:800}
+    nav a{margin:0 10px;color:var(--muted);font-weight:600}
+    .container{max-width:1100px;margin:28px auto;padding:0 20px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+    .hero-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:28px;border-radius:14px;box-shadow:0 6px 30px rgba(2,6,23,0.6);}
+    .hero h1{font-size:34px;margin:0 0 8px;line-height:1.02}
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);color:var(--accent);font-weight:700;margin-bottom:14px}
+    .cta{display:inline-block;margin-top:12px;padding:10px 16px;border-radius:10px;background:var(--accent);color:white;font-weight:700}
+    .card-stats{display:flex;gap:12px;margin-top:18px}
+    .stat{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:10px 12px;border-radius:10px;text-align:center}
+    .heroes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:18px}
+    .hero-slot{background:var(--card);padding:12px;border-radius:10px;text-align:center}
+    .hero-slot img{width:100%;height:110px;object-fit:cover;border-radius:8px}
+    section{margin-top:28px}
+    .grid-2{display:grid;grid-template-columns:1fr 420px;gap:18px}
+    .patch{padding:14px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}
+    .match-list{list-style:none;padding:0;margin:0}
+    .match-item{display:flex;justify-content:space-between;padding:12px;border-radius:10px;background:rgba(255,255,255,0.01);margin-bottom:8px}
+    footer{margin-top:36px;padding:24px 0;text-align:center;color:var(--muted);font-size:14px}
+    /* responsive */
+    @media (max-width:980px){.hero{grid-template-columns:1fr} .grid-2{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="mark">D2</div>
+      <div>
+        <div style="font-weight:800">Dota2 Hub</div>
+        <div style="font-size:12px;color:var(--muted)">fan site • builds • matches • patch notes</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#heroes">Heroes</a>
+      <a href="#patches">Patches</a>
+      <a href="#matches">Matches</a>
+      <a href="#community">Community</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <span class="tag">Latest Patch • 7.36</span>
+        <h1>Welcome to <span style="color:var(--accent)">Dota2 Hub</span></h1>
+        <p style="color:var(--muted);margin-top:8px">Latest hero guides, patch summaries, pro matches and community highlights — built for players and fans.</p>
+        <div class="card-stats">
+          <div class="stat">
+            <div style="font-weight:800;font-size:18px">120+</div>
+            <div style="color:var(--muted);font-size:12px">Hero Guides</div>
+          </div>
+          <div class="stat">
+            <div style="font-weight:800;font-size:18px">34</div>
+            <div style="color:var(--muted);font-size:12px">Active Tournaments</div>
+          </div>
+          <div class="stat">
+            <div style="font-weight:800;font-size:18px">8.9k</div>
+            <div style="color:var(--muted);font-size:12px">Members</div>
+          </div>
+        </div>
+        <a class="cta" href="#matches">See live matches</a>
+
+        <div style="margin-top:18px">
+          <h3 style="margin:8px 0">Featured Heroes</h3>
+          <div class="heroes-grid" id="heroes">
+            <div class="hero-slot">
+              <img src="https://via.placeholder.com/300x180?text=Invoker" alt="Invoker">
+              <div style="font-weight:700;margin-top:8px">Invoker</div>
+              <div style="font-size:12px;color:var(--muted)">Mid • Carry</div>
+            </div>
+            <div class="hero-slot">
+              <img src="https://via.placeholder.com/300x180?text=Juggernaut" alt="Juggernaut">
+              <div style="font-weight:700;margin-top:8px">Juggernaut</div>
+              <div style="font-size:12px;color:var(--muted)">Carry</div>
+            </div>
+            <div class="hero-slot">
+              <img src="https://via.placeholder.com/300x180?text=Crystal+Maiden" alt="Crystal Maiden">
+              <div style="font-weight:700;margin-top:8px">Crystal Maiden</div>
+              <div style="font-size:12px;color:var(--muted)">Support</div>
+            </div>
+            <div class="hero-slot">
+              <img src="https://via.placeholder.com/300x180?text=Phantom+Assassin" alt="Phantom Assassin">
+              <div style="font-weight:700;margin-top:8px">Phantom Assassin</div>
+              <div style="font-size:12px;color:var(--muted)">Carry</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside style="padding:18px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);height:100%">
+        <h3 style="margin:0 0 10px">Quick Links</h3>
+        <ul style="list-style:none;padding:0;margin:0;color:var(--muted)">
+          <li style="padding:8px 0">• Patch notes</li>
+          <li style="padding:8px 0">• Hero builds</li>
+          <li style="padding:8px 0">• Pro matches</li>
+          <li style="padding:8px 0">• Community guides</li>
+        </ul>
+
+        <div style="margin-top:18px">
+          <h4 style="margin:0 0 8px">Top Stream</h4>
+          <div style="background:rgba(0,0,0,0.25);padding:12px;border-radius:8px">
+            <div style="font-weight:700">TopStreamer123</div>
+            <div style="color:var(--muted);font-size:13px">Live • 12,345 viewers</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="grid-2">
+      <div class="patch">
+        <h3 id="patches" style="margin-top:0">Latest Patch Notes</h3>
+        <p style="color:var(--muted);margin-top:6px">Patch 7.36 — quick highlights and gameplay changes.</p>
+        <ul style="margin-top:12px;color:var(--muted)">
+          <li>• Hero balance updates to many cores (damage, talents).</li>
+          <li>• New neutral items refreshed; bounty improvements.</li>
+          <li>• Map tweaks and Roshan respawn timing adjustments.</li>
+        </ul>
+
+        <h4 style="margin-top:12px">Read full patch</h4>
+        <p style="color:var(--muted);font-size:13px">(Placeholder) Link to full patch notes and changelog.</p>
+      </div>
+
+      <aside class="patch">
+        <h4 style="margin:0 0 8px">Upcoming Matches</h4>
+        <ul class="match-list" id="matches">
+          <li class="match-item"><div><strong>Team A</strong> vs <strong>Team B</strong></div><div style="color:var(--muted);font-size:13px">Oct 30 • 18:00</div></li>
+          <li class="match-item"><div><strong>EG</strong> vs <strong>OG</strong></div><div style="color:var(--muted);font-size:13px">Nov 2 • 20:00</div></li>
+          <li class="match-item"><div><strong>Team Secret</strong> vs <strong>TBD</strong></div><div style="color:var(--muted);font-size:13px">Nov 5 • 16:00</div></li>
+        </ul>
+
+        <div style="margin-top:12px">
+          <h5 style="margin:0 0 6px">Live Scores</h5>
+          <div style="font-weight:800;font-size:18px">—</div>
+          <div style="color:var(--muted);font-size:13px">No live match at the moment</div>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top:20px" id="community">
+      <h3>Community Highlights</h3>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+        <div style="flex:1;min-width:220px;padding:12px;border-radius:12px;background:var(--card)">
+          <strong>Guide: Invoker Mid</strong>
+          <p style="color:var(--muted);font-size:13px;margin-top:8px">A quick build and skill order for season 7.36.</p>
+        </div>
+        <div style="flex:1;min-width:220px;padding:12px;border-radius:12px;background:var(--card)">
+          <strong>Clip: Amazing Save</strong>
+          <p style="color:var(--muted);font-size:13px;margin-top:8px">A clutch save from a support player in the lower bracket.</p>
+        </div>
+        <div style="flex:1;min-width:220px;padding:12px;border-radius:12px;background:var(--card)">
+          <strong>Mod: Custom HUD</strong>
+          <p style="color:var(--muted);font-size:13px;margin-top:8px">Community-made HUD with compact minimap and stats.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © Dota2 Hub — Fan Project. Not affiliated with Valve or Dota 2.
+    </footer>
+  </main>
+
+  <script>
+    // Small interactive bits (client-side only)
+    document.querySelectorAll('nav a').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();const id=a.getAttribute('href').slice(1);document.getElementById(id)?.scrollIntoView({behavior:'smooth'});})});
+  </script>
+</body>
+</html>
